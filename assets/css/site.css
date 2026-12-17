@@ -46,11 +46,20 @@ header {
   width: 225px;
 }
 
-header img {
+figure {
+  margin: 0 0 16px;
+}
+
+figure img {
+  display: block;
   max-width: 100%;
   height: auto;
-  margin-bottom: 10px;
   border-radius: 8px;
+}
+
+figcaption {
+  margin-top: 6px;
+  font-size: 13px;
 }
 
 .name {
@@ -161,7 +170,7 @@ hr {
     border-bottom: 1px solid var(--line);
   }
 
-  header img {
+  figure {
     display: none;
   }
 
