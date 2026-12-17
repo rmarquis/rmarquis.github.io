@@ -18,8 +18,8 @@ More about me on [GitHub](https://github.com/rmarquis).
 
 * [WSL & Arch Linux](./wsl): set up a WSL development environment with Arch Linux.
 * [Shell customization](./sh): shell prompt customization with Starship.
-* [Zsh graphical cheat sheet](https://docs.google.com/spreadsheets/d/1hAU7Sbczpeok6jt2neGdcCI-HnvWIGtNbA9zvIcLj2w/)
-* [Escape Key](https://rmarquis.github.io/escapekey/): interactive Vim/Neovim reference and cheat sheet.
+* [The Return Key](https://rmarquis.github.io/returnkey/): interactive Zsh keyboard shortcut cheat sheet.
+* [The Escape Key](https://rmarquis.github.io/escapekey/): interactive Vim/Neovim reference and cheat sheet.
 * [Chess Learning Paths](https://rmarquis.github.io/chessfactor/): the ChessFactor video courses, reconstructed as guided learning paths.
 
 ### Certifications
