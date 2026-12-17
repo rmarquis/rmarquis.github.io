@@ -36,9 +36,13 @@ Analysis:
 * [DecodeChess.com](https://decodechess.com/)
 
 Courses:
-* [ChessFactor.com](https://chessfactor.com)
+* [Lichess Learn](https://lichess.org/learn) - interactive introduction to the rules and piece movement
+* [Lichess Practice](https://lichess.org/practice) - interactive exercises on checkmates, tactics and endgames
+* [Chess Learning Paths](https://rmarquis.github.io/chessfactor/) - the ChessFactor video courses, reconstructed as five guided paths
+* [Chess Fundamentals](https://www.youtube.com/playlist?list=PLl9uuRYQ-6MBwqkmwT42l1fI7Z0bYuwwO) by IM John Bartholomew
 * [Building Habits](https://www.youtube.com/playlist?list=PL8N8j2e7RpPnpqbISqi1SJ9_wrnNU3rEm) (full version) by GM Aman Hambleton
 * [LoneWolf League (30+30 games)](https://www.youtube.com/playlist?list=PLl9uuRYQ-6MCYu9m5ji2tJgIoU7JMHkD9) by IM John Bartholomew
+* Speedruns by GM Daniel Naroditsky: [Original](https://www.youtube.com/playlist?list=PLT1F2nOxLHOcmi_qi1BbY6axf5xLFEcit), [Beginner to Master](https://www.youtube.com/playlist?list=PLT1F2nOxLHOfQ-eoJTpyvKkQFwYewDduj), [Master Class](https://www.youtube.com/playlist?list=PLT1F2nOxLHOefj_z54LNBpnASnIROm43e), [The Sensei](https://www.youtube.com/playlist?list=PLT1F2nOxLHOeyyw85utYJpWtSmxvA-2WR), [Top Theory](https://www.youtube.com/playlist?list=PLT1F2nOxLHOc80pNT3XH1xUDyeom46R3X), [Develop Your Instincts](https://www.youtube.com/playlist?list=PLT1F2nOxLHOdrvOyOXb_l2yGJrkwLA72Z)
 
 ### Videos
 
