@@ -1,9 +1,8 @@
 ---
 layout: default
+title: Shell customization
 permalink: /sh
 ---
-
-## [Home](/) >> Shell customization
 
 Shell prompt customization, using [Starship](https://starship.rs/) as a minimal, fast and customizable cross-shell.
 

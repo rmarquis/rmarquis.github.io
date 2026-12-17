@@ -99,6 +99,15 @@ h1, h2, h3 {
   line-height: 1.1;
 }
 
+h1 {
+  font-size: 1.75em;
+}
+
+.breadcrumb {
+  margin-bottom: 8px;
+  font-size: 13px;
+}
+
 a {
   color: var(--link);
   text-decoration: none;

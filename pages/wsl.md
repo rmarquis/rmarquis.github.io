@@ -1,9 +1,8 @@
 ---
 layout: default
+title: WSL & Arch Linux
 permalink: /wsl
 ---
-
-## [Home](/) >> WSL & Arch Linux
 
 A step-by-step guide to setting up a WSL 2 development environment using [Arch Linux](https://www.archlinux.org/).
 

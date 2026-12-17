@@ -1,9 +1,9 @@
 ---
 layout: default
+title: Zig
 permalink: /zg
+parent: /cs
 ---
-
-## [Home](/) >> [Computer Sciences](./cs) >> Zig
 
 Useful resources for the Zig programming language.
 

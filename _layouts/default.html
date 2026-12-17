@@ -21,6 +21,16 @@
       </nav>
     </header>
     <main>
+      {% if page.url != "/" %}
+      <p class="breadcrumb">
+        <a href="{{ '/' | relative_url }}">Home</a> &raquo;
+        {% if page.parent %}
+        {% assign parent = site.pages | where: "permalink", page.parent | first %}
+        <a href="{{ parent.url | relative_url }}">{{ parent.title | escape }}</a> &raquo;
+        {% endif %}
+      </p>
+      {% endif %}
+      <h1>{{ page.title | escape }}</h1>
       {{ content }}
     </main>
   </body>

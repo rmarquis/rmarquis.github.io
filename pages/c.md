@@ -1,9 +1,9 @@
 ---
 layout: default
+title: C
 permalink: /c
+parent: /cs
 ---
-
-## [Home](/) >> [Computer Sciences](./cs) >> C
 
 Useful resources for the C programming language.
 

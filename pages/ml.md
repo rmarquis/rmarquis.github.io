@@ -1,9 +1,8 @@
 ---
 layout: default
+title: Machine Learning
 permalink: /ml
 ---
-
-## [Home](/) >> Machine Learning
 
 Useful resources for Machine Learning and Statistics.
 

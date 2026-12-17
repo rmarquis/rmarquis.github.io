@@ -1,9 +1,8 @@
 ---
 layout: default
+title: Certificates
 permalink: /ct
 ---
-
-## [Home](/) >> Certificates
 
 My specialization certificates.
 

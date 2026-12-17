@@ -1,8 +1,7 @@
 ---
 layout: default
+title: Home
 ---
-
-## Home
 
 Hi, I'm Rémy. I work with machine learning and collect notes on programming, tools, and languages.
 

@@ -1,9 +1,8 @@
 ---
 layout: default
+title: Chess
 permalink: /ch
 ---
-
-## [Home](/) >> Chess
 
 Resources for learning chess and programming chess engines.
 

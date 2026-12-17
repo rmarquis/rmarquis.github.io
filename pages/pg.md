@@ -1,9 +1,9 @@
 ---
 layout: default
+title: Procedural Generation
 permalink: /pg
+parent: /cs
 ---
-
-## [Home](/) >> [Computer Sciences](./cs) >> Procedural Generation
 
 Useful resources for procedural content generation.
 

@@ -1,9 +1,8 @@
 ---
 layout: default
+title: Computer Sciences
 permalink: /cs
 ---
-
-## [Home](/) >> Computer Sciences
 
 Useful resources for Computer Sciences and programming language.
 

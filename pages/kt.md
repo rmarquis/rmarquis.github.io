@@ -1,9 +1,9 @@
 ---
 layout: default
+title: Kotlin
 permalink: /kt
+parent: /cs
 ---
-
-## [Home](/) >> [Computer Sciences](./cs) >> Kotlin
 
 Useful resources for the Kotlin programming language.
 
