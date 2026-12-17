@@ -1,0 +1,173 @@
+/* Originally based on the Minimalist theme (CC0): https://github.com/BDHU/minimalist */
+
+:root {
+  color-scheme: light;
+  --bg: #fff;
+  --text: #737373;
+  --heading: #212121;
+  --link: #0077b3;
+  --link-hover: #005f8f;
+  --line: #e6e6e6;
+  --code: #333;
+  --code-bg: #f7f7f7;
+}
+
+/* "screen" keeps printed pages light */
+@media screen and (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #1a1a1a;
+    --text: #b3b3b3;
+    --heading: #e6e6e6;
+    --link: #3bf;
+    --link-hover: #0a9ff5;
+    --line: #262626;
+    --code: #ccc;
+    --code-bg: #080808;
+  }
+}
+
+body {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 50px;
+  background: var(--bg);
+  color: var(--text);
+  font: 15px/1.5 system-ui, sans-serif;
+}
+
+/* Sidebar */
+header {
+  position: sticky;
+  top: 50px;
+  width: 225px;
+}
+
+header img {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 8px;
+}
+
+.name {
+  color: var(--heading);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+nav a {
+  color: var(--heading);
+}
+
+.icon {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -0.125em;
+}
+
+/* Content */
+main {
+  width: 610px;
+  min-width: 0;
+}
+
+h1, h2, h3, h4, h5, h6, p, ul, ol, pre {
+  margin: 0 0 20px;
+}
+
+li > ul, li > ol {
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6, strong {
+  color: var(--heading);
+}
+
+h1, h2, h3 {
+  line-height: 1.1;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  color: var(--link-hover);
+}
+
+code, pre {
+  color: var(--code);
+  font-family: ui-monospace, Consolas, Menlo, monospace;
+  font-size: 13px;
+}
+
+pre {
+  padding: 8px 15px;
+  overflow-x: auto;
+  background: var(--code-bg);
+  border: 1px solid var(--line);
+  border-radius: 5px;
+}
+
+blockquote {
+  margin: 0;
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
+  font-style: italic;
+}
+
+hr {
+  width: 30%;
+  height: 1px;
+  margin: 10px auto 30px;
+  border: 0;
+  background: var(--line);
+}
+
+/* Narrow screens and print: sidebar becomes a plain header */
+@media print, (max-width: 960px) {
+  body {
+    display: block;
+    overflow-wrap: break-word;
+  }
+
+  header {
+    position: static;
+    width: auto;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  header img {
+    display: none;
+  }
+
+  nav {
+    flex-direction: row;
+    gap: 12px;
+  }
+
+  main {
+    width: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 15px;
+  }
+}
