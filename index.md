@@ -17,6 +17,7 @@ More about me on [GitHub](https://github.com/rmarquis).
 ### Guides
 
 * [WSL & Arch Linux](./wsl): set up a WSL development environment with Arch Linux.
+* [Distrogenesis](https://rmarquis.github.io/distrogenesis/): development models of foundational Linux distributions, compared.
 * [Shell customization](./sh): shell prompt customization with Starship.
 * [The Return Key](https://rmarquis.github.io/returnkey/): interactive Zsh keyboard shortcut cheat sheet.
 * [The Escape Key](https://rmarquis.github.io/escapekey/): interactive Vim/Neovim reference and cheat sheet.
